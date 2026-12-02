@@ -109,6 +109,8 @@ def sheet01():
     P2, (w2, h2), _ = put3d(ax, view_matrix(-115, 25), 45, 40, 0, lines=mb.LINES, fit=(55, 62))
     A2 = mb.ANCH
     leader(ax, P2(A2["palm"]), (92, 70), "손바닥 3단 프랙탈 패드 (DWG-03)")
+    if mb.FINGER_PADS:
+        leader(ax, P2(A2["fpad2"]), (92, 92), "손가락·엄지 첫마디 패드 (DWG-06)")
     leader(ax, P2(A2["thumb_tip"]), (20, 76), "엄지\n(마주 봄)")
     ax.text(45 + w2 / 2, 35, "손바닥 쪽", fontsize=6.5, weight="bold", ha="center")
     mb.build_all(dict(POSE0))
@@ -144,7 +146,8 @@ def sheet01():
         "구동: 손가락 1개로 당김 고리 → 휘플트리 → 실 4가닥 (전부 손 구동)",
         "      엄지 1/2 · 검지 1/6 · 중지 1/6 · 약지 1/6 로 힘이 나뉨",
         "복원: 손등 고무줄 + 패드 시소 고무줄 / 팔 자세는 축 마찰로 유지",
-        "패드: 손바닥 3단 프랙탈(휘플트리형) 시소 7개 → 접촉점 4곳",
+        ("패드: 손바닥 3단(접촉 4곳) + 손가락·엄지 첫마디 2단 4개(2곳씩) = 12곳" if mb.FINGER_PADS
+         else "패드: 손바닥 3단 프랙탈(휘플트리형) 시소 7개 → 접촉점 4곳"),
         f"크기: 상자 {mb.BOX[0]:.0f}×{mb.BOX[1]:.0f}×{mb.BOX[2]:.0f} + 팔 길이 약 450 / 손 90×240",
         f"무게(추정): 골판지 약 {g:.0f} g + 빨대·젓가락·실 약 {ex:.0f} g = 약 {g + ex:.0f} g",
         "          (물병 무게추 제외, 상자 실측 무게로 고칠 것)",
@@ -218,7 +221,8 @@ def sheet02():
         "3  H2를 손등 쪽에 목공풀로 붙임 (손가락 부분은 안 붙임).",
         "4  두 장을 겹친 채 Ø4 구멍 4개를 송곳으로 뚫음.",
         "5  빨대 자르기: 마디마다 (마디 길이 - 10) mm",
-        "   손바닥 쪽 손가락 마디 9개 + 엄지 2개,",
+        ("   중간·끝마디 6개 + 엄지 끝마디 1개 (첫마디는 패드 터널)," if mb.FINGER_PADS
+         else "   손바닥 쪽 손가락 마디 9개 + 엄지 2개,"),
         "   손등 쪽 4개 (구멍 → 손목 탭).  글루건/테이프로 붙임.",
         "6  치실을 손끝에서 매듭 + 테이프로 고정 → 마디 빨대",
         "   → 관절 아래 구멍 → 손등 빨대 → 탭 아래로.",
@@ -232,20 +236,22 @@ def sheet02():
 
 
 # ================================================================== DWG-03 프랙탈 패드
-def pad_profile(ax, origin, sc, tilts=None, color_leaf="#E0C39A"):
-    draw_part(ax, "P0", origin, sc, fc="#E9D9C2", label=False)
-    kids = child_positions(mb.PAD)
+def pad_profile(ax, origin, sc, tilts=None, color_leaf="#E0C39A", holder="P0", levels=None, codes=None):
+    levels = levels or mb.PAD
+    codes = codes or [f"P{i + 1}" for i in range(len(levels))]
+    draw_part(ax, holder, origin, sc, fc="#E9D9C2", label=False)
+    kids = child_positions(levels)
     Rm = lambda d: np.array([[math.cos(math.radians(d)), -math.sin(math.radians(d))],
                              [math.sin(math.radians(d)), math.cos(math.radians(d))]])
     leaves = []
 
     def rec(i, o, ang, path):
-        p = mb.PAD[i]
+        p = levels[i]
         a = 0 if tilts is None else (tilts[i][path] if isinstance(tilts[i], (list, tuple)) else tilts[i])
         ang2 = ang + a
         centre = o + Rm(ang) @ np.array([0, lvl_H(p)])
-        Q = (Rm(ang2) @ geom.PARTS[f"P{i + 1}"].outline.T).T + centre
-        leaf = i == len(mb.PAD) - 1
+        Q = (Rm(ang2) @ geom.PARTS[codes[i]].outline.T).T + centre
+        leaf = i == len(levels) - 1
         ax.add_patch(Polygon(Q * sc + origin, closed=True, fc=color_leaf if leaf else "#C9A47C", ec=INK, lw=0.5, zorder=3 + i))
         ax.plot(*(centre * sc + origin), marker="+", color="#c0392b", ms=4.5, mew=0.7, zorder=10)
         if leaf:
@@ -303,6 +309,9 @@ def sheet03():
             mdim(ax, (x, y_row + (y1 - y0) * sc), (x + (x1 - x0) * sc, y_row + (y1 - y0) * sc), 3, sc, fs=5)
             x += (x1 - x0) * sc + 12
     view_label(ax, 350, 178, "C. 자를 부품 (2:1)", fs=7)
+    if mb.FINGER_PADS:
+        ax.text(305, 128, "P2·P2s·P3 수량은 손가락 패드(DWG-06)와\n같이 쓰는 전체 수량", fontsize=5.3, va="top",
+                color="#8a3b12", linespacing=1.5)
     ax.text(350, 171, "실제 크기는 A4 템플릿 사용", fontsize=5.3, ha="center")
     ax.text(305, 118, "P1s·P2s = 가운데 겹과 같은 길이의\n직사각형. 가운데 겹 양옆에 붙여\n위 시소의 원호가 옆으로 빠지지 않게 함.",
             fontsize=5.3, va="top", linespacing=1.5)
@@ -479,7 +488,8 @@ def sheet05():
         "0:00-0:30  팀원 음성 설명: 손 모양 4손가락 + 2관절 팔 + 프랙탈 패드",
         "0:30-0:50  구조: 손 판 접는 관절, 실·휘플트리, 패드 시소가 움직이는 모습",
         "0:50-1:20  강체: 기울어진 상자 → 평판 패드는 미끄러짐, 프랙탈 패드는 잡음",
-        "1:20-1:45  유연체: 스펀지·비닐봉지 (손가락이 형상을 감쌈)",
+        ("1:20-1:45  유연체: 스펀지·비닐봉지 (손가락이 감싸고 첫마디 패드가 굴곡 따라 기움)" if mb.FINGER_PADS
+         else "1:20-1:45  유연체: 스펀지·비닐봉지 (손가락이 형상을 감쌈)"),
         "1:45-2:10  케이블: 묶인 충전 케이블 다발 감아 들기",
         "2:10-2:40  취성: 감자칩·달걀 (힘이 4곳으로 나뉘어 안 깨짐)",
         "2:40-2:55  팔로 집어서 옮겨 놓기 (어깨·팔꿈치 사용)",
@@ -498,9 +508,94 @@ def sheet05():
     note_box(ax, 262, 190, 150, check, title="규정 · 가산점 확인", fs=5.4, lh=3.6)
 
 
+# ================================================================== DWG-06 손가락 패드
+def sheet06():
+    mb.build_hand_alone(dict(BUILD_POSE))
+    fig, ax = new_sheet("DWG-06", "손가락·엄지 첫마디 패드 (2배 확대)", "2:1 / 3D 투상")
+    sc = 2.0
+    c, tun, Lf = mb.FPAD_C, mb.FPAD_TUN, mb.FPAD_L
+    L0 = mb.PH[0]
+
+    def finger_profile(o, tilts, title):
+        # 손가락 첫마디 판(단면) + 바깥 겹(뒤, 점선) + 가운데 겹 + 시소 2단
+        ax.add_patch(Polygon(np.array([[-L0 / 2, -c - T], [L0 / 2, -c - T], [L0 / 2, -c], [-L0 / 2, -c]]) * sc + o,
+                             closed=True, fc="#C9A47C", ec=INK, lw=0.5, zorder=2))
+        ch = geom.PARTS["F0s"].outline
+        ax.add_patch(Polygon(ch * sc + o, closed=True, fc="#F3E9DA", ec="#6b5a46", lw=0.6, ls=(0, (3, 2)), zorder=1.5))
+        leaves = pad_profile(ax, o, sc, tilts=tilts, holder="F0", levels=mb.FPAD, codes=["P2", "P3"])
+        ax.plot([o[0] - (L0 / 2 + 6) * sc, o[0] + (L0 / 2 + 6) * sc], [o[1] + (-c + tun / 2) * sc] * 2, color="#D23C3C", lw=1.0, zorder=7)
+        for xx, t_ in ((-L0 / 2, "MCP 접는 선"), (L0 / 2, "PIP 접는 선")):
+            ax.plot([o[0] + xx * sc] * 2, [o[1] + (-c - T - 3) * sc, o[1] + (-c + 2) * sc], ls=(0, (3, 2)), lw=0.6, color=FOLD_C)
+            ax.text(o[0] + xx * sc, o[1] + (-c - T - 5) * sc, t_, fontsize=5.2, ha="center", color=FOLD_C)
+        view_label(ax, o[0], o[1] + 34 * sc, title)
+        return leaves
+
+    o1 = np.array([85.0, 196.0])
+    finger_profile(o1, None, "A. 평상시 (가운데 겹 단면)")
+    dim(ax, o1 + (-Lf / 2 * sc, -c * sc), o1 + (Lf / 2 * sc, -c * sc), -14, f"{Lf:.0f}")
+    dim(ax, o1 + (-L0 / 2 * sc, (-c - T) * sc), o1 + (L0 / 2 * sc, (-c - T) * sc), -22, f"첫마디 {L0:.0f}")
+    hgt = c + sum(lvl_H(q) for q in mb.FPAD)
+    dim(ax, o1 + (Lf / 2 * sc, -c * sc), o1 + (Lf / 2 * sc, (hgt - c) * sc), -12, f"{hgt:.1f}")
+    dim(ax, o1 + (-Lf / 2 * sc, -c * sc), o1 + (-Lf / 2 * sc, 0), 6, f"{c:.0f}", fs=5)
+    leader(ax, o1 + (-20, (-c + tun / 2) * sc), (18, 242), f"실 터널 {T:.0f}×{tun:.0f} (치실만 지나감, 빨대 없음)", fs=5.5)
+    leader(ax, o1 + (-Lf / 2 * sc + 3, -c * sc + 3), (18, 250), "바깥 겹 F0s (점선, 손가락 판에 붙음)", fs=5.5)
+    leader(ax, o1 + (-14, -4), (18, 258), f"가운데 겹 F0 (바깥 겹보다 {tun:.0f} 높게 붙음)", fs=5.5)
+
+    o2 = np.array([235.0, 196.0])
+    leaves = finger_profile(o2, [-8, [12, -9]], "B. 굴곡에 맞춰 기운 모습")
+    Rm = lambda d: np.array([[math.cos(math.radians(d)), -math.sin(math.radians(d))], [math.sin(math.radians(d)), math.cos(math.radians(d))]])
+    pts = []
+    L3 = mb.FPAD[-1]["L"]
+    for cc, a in leaves:
+        pts += [cc + Rm(a) @ np.array([-L3 / 2, 0]), cc + Rm(a) @ np.array([L3 / 2, 0])]
+    pts = np.array(sorted(pts, key=lambda q: q[0]))
+    ax.plot(*(pts * sc + o2).T, color="#2c7fb8", lw=1.0, ls=(0, (4, 2)), zorder=20)
+    ax.text(*(pts[-1] * sc + o2 + (3, 3)), "물체 표면", fontsize=5.5, color="#2c7fb8")
+
+    # 3D: 쥔 손
+    mb.build_hand_alone({**POSE0, **dict(mcp=38, pip=42, dip=28, th_fold=58, th_ip=25)})
+    P3d, (w3, h3), _ = put3d(ax, view_matrix(-70, 12), 318, 150, 0, lines=mb.LINES, fit=(88, 118))
+    view_label(ax, 318 + w3 / 2, 278, "C. 쥔 모습", fs=7)
+
+    # 부품 2:1
+    x = 22; y_row = 104
+    for code, fc in (("F0", "#E9D9C2"), ("F0s", "#E9D9C2")):
+        p = geom.PARTS[code]
+        x0, y0, x1, y1 = p.bbox
+        org = np.array([x - x0 * sc, y_row - y0 * sc])
+        draw_part(ax, code, org, sc, fc=fc, label=False)
+        ax.text(x + (x1 - x0) * sc / 2, y_row - 4.5, f"{code} ×{geom.qty(code)}  {p.name}", fontsize=5.6, ha="center",
+                weight="bold", color="#5a2d0c")
+        mdim(ax, (x, y_row + (y1 - y0) * sc), (x + (x1 - x0) * sc, y_row + (y1 - y0) * sc), 3, sc, fs=5)
+        mdim(ax, (x + (x1 - x0) * sc, y_row), (x + (x1 - x0) * sc, y_row + (y1 - y0) * sc), -4, sc, fs=5)
+        x += (x1 - x0) * sc + 18
+    view_label(ax, 80, 136, "D. 새로 자를 부품 (2:1)", fs=7)
+    ax.text(22, 88, f"시소는 손바닥 패드와 같은 부품: P2 ×{geom.qty('P2')}, P2s ×{geom.qty('P2s')}, P3 ×{geom.qty('P3')} "
+                    "(전체 수량, 모양은 DWG-03)", fontsize=5.6, va="center")
+    notes = [
+        "왜 첫마디에만: 패드 높이가 약 22 mm라 중간·끝마디에도 달면 관절을 굽힐 때 패드끼리 부딪힘.",
+        "  끝마디는 얇게 남겨 바닥의 케이블을 떠 잡고 작은 물체를 손끝으로 집음.",
+        "같은 모듈: 손가락 패드 = 손바닥 패드의 위 2단(P2 + P3 ×2). 접촉점은 손바닥 4 + 첫마디 2×4 = 12곳.",
+        "실 길: 첫마디에서는 빨대 대신 받침 아래 터널로 치실이 지나감 (가운데 겹이 3 mm 떠 있음).",
+        "만드는 순서",
+        "  ① 손 판 첫마디의 표시선(사각형) 양쪽 긴 변에 F0s 2장을 세워 목공풀로 붙임 (안쪽 간격 4)",
+        "  ② 치실을 먼저 통과시킨 뒤, F0를 두 장 사이 위쪽에 끼워 붙임 (아래 3 mm는 비움)",
+        "  ③ P2 가운데 겹 양옆에 P2s를 붙이고 홈에 얹음 → P3 2개를 P2 위 홈에 얹음",
+        "  ④ 얇은 고무줄을 F0s 위 작은 홈에 걸고 P3 위로 느슨하게 넘김 (복원)",
+        "엄지는 첫마디 가운데, 엄지 방향으로 같은 방법으로 붙임.",
+    ]
+    note_box(ax, 176, 126, 236, notes, title="손가락 패드 설명", fs=5.3, lh=3.6)
+
+
 # ================================================================== main
-def main():
-    for f in (sheet01, sheet02, sheet03, sheet04, sheet05):
+def main(palm_only=False):
+    global OUT
+    mb.FINGER_PADS = not palm_only
+    if palm_only:
+        OUT = os.path.join(OUT, "v1_손바닥패드만")
+        os.makedirs(os.path.join(OUT, "sheets"), exist_ok=True)
+    sheets = [sheet01, sheet02, sheet03, sheet04, sheet05] + ([] if palm_only else [sheet06])
+    for f in sheets:
         f()
     pdf_path = os.path.join(OUT, "도면_상자그리퍼_A3.pdf")
     with PdfPages(pdf_path) as pdf:
@@ -512,4 +607,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(palm_only="--palm-only" in sys.argv)

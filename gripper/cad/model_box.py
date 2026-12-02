@@ -39,6 +39,13 @@ PAD = [dict(L=56, D=7.0, g=4.0, R=14.0), dict(L=26, D=5.0, g=3.5, R=10.0), dict(
 PAD_C = 10.0                        # 받침 높이
 PAD_Z = 45.0                        # 손바닥에서 패드 중심 Z
 
+FINGER_PADS = True                  # False = v1 (손바닥 패드만)
+FPAD = PAD[1:]                      # 손가락 첫마디 패드 = 손바닥 패드 위 2단과 같은 부품 (P2, P3)
+FPAD_C = 8.0                        # 손가락 받침 높이
+FPAD_TUN = 3.0                      # 받침 가운데 겹 아래 실 터널 높이
+FPAD_L = FPAD[0]["L"] + 4           # 손가락 받침 길이 (30)
+FPAD_TILTS = [[-6, [9, -7]], [5, [-8, 10]], [-4, [7, -9]], [7, [-10, 6]]]
+
 BOX = (200.0, 250.0, 150.0)         # 택배 상자 X, Y, Z (가지고 있는 상자에 맞춰 바꿈)
 SH_Y, SH_Z = -60.0, 125.0           # 어깨 축 위치 (상자 안)
 UA = dict(outer=40.0, length=220.0, hole0=20.0, hole1=200.0)     # 상박
@@ -126,13 +133,24 @@ def build_hand(H):
     p.folds = folds
     # 빨대 표시선: 손 판(H1) = 손바닥 쪽 손가락 마디, 보강판(H2) = 손등 쪽 실 길
     marks = []
+
+    def box_marks(c, a, b, hu, hw):
+        P = [c + a * su * hu + b * sw * hw for su, sw in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+        return [(tuple(P[i]), tuple(P[(i + 1) % 4])) for i in range(4)]
     for xc in FXS:
         z = PALM_H
         for k in range(3):
-            marks.append(((xc, z + 5), (xc, z + PH[k] - 5)))
+            if k == 0 and FINGER_PADS:
+                marks += box_marks(np.array([xc, z + PH[0] / 2]), np.array([0, 1.0]), np.array([1.0, 0]), FPAD_L / 2, 1.5 * T)
+            else:
+                marks.append(((xc, z + 5), (xc, z + PH[k] - 5)))
             z += PH[k]
     s1 = Cc + u2 * 5; s2 = Cc + u2 * (TH_LEN[0] - 5); s3 = Cc + u2 * (TH_LEN[0] + 5); s4 = Cc + u2 * (sum(TH_LEN) - 8)
-    marks += [(tuple(s1), tuple(s2)), (tuple(s3), tuple(s4))]
+    if FINGER_PADS:
+        marks += box_marks(Cc + u2 * TH_LEN[0] / 2, u2, n2, FPAD_L / 2, 1.5 * T)
+    else:
+        marks.append((tuple(s1), tuple(s2)))
+    marks.append((tuple(s3), tuple(s4)))
     p.marks = marks
     holes = [(xc, HOLE_Z, 2.0) for xc in FXS] + [(TH_HOLE[0], TH_HOLE[1], 2.0)]
     p.holes = holes
@@ -153,6 +171,7 @@ def build_hand(H):
         base = H @ Tm(xc, 0, PALM_H)
         angs = (POSE["mcp"], POSE["pip"], POSE["dip"])
         pts_t = []
+        FP = None
         for k in range(3):
             M = base @ Rx(angs[k])
             Lk = PH[k]
@@ -166,11 +185,19 @@ def build_hand(H):
             place(code, M, "X,Z,Y", -T, 0, C1)
             # 빨대 + 실
             y_s = -T - STRAW_R
-            LINES.append((np.array([W(M, (0, y_s, 5)), W(M, (0, y_s, Lk - 5))]), "#3C8DD2", 4.0, "빨대"))
-            pts_t += [W(M, (0, y_s, 3)), W(M, (0, y_s, Lk - 3))]
+            if k == 0 and FINGER_PADS:          # 첫마디: 빨대 대신 패드 받침 아래 터널로 실이 지나감
+                yt = -T - FPAD_TUN / 2
+                pts_t += [W(M, (0, yt, 3)), W(M, (0, yt, Lk - 3))]
+                FP = M @ Tm(0, -T - FPAD_C, Lk / 2) @ S_PAD
+            else:
+                LINES.append((np.array([W(M, (0, y_s, 5)), W(M, (0, y_s, Lk - 5))]), "#3C8DD2", 4.0, "빨대"))
+                pts_t += [W(M, (0, y_s, 3)), W(M, (0, y_s, Lk - 3))]
             # 손등 고무줄
             base = M @ Tm(0, 0, Lk)
         ANCH[f"tip{i}"] = W(base, (0, -T, 0))
+        if FP is not None:
+            FP_FRAMES.append(FP)
+            ANCH[f"fpad{i}"] = W(FP, (0, 14, 0))
         yb = T + STRAW_R
         route = pts_t[::-1] + [W(H, (xc, -T - 1, PALM_H + 1)), W(H, (xc, -T - 1, HOLE_Z)), W(H, (xc, yb, HOLE_Z)),
                                W(H, (xc * 0.2, yb, 4)), W(H, (0, yb, -TAB_L))]
@@ -196,26 +223,75 @@ def build_hand(H):
     M2 = Th @ Tm(TH_LEN[0], 0, 0) @ Rz(-POSE["th_ip"]) @ Tm(-TH_LEN[0], 0, 0)
     place("_t2", M2, "X,Z,Y", -T, 0, C1)
     y_s = -T - STRAW_R
-    LINES.append((np.array([W(Th, (5, y_s, 0)), W(Th, (TH_LEN[0] - 5, y_s, 0))]), "#3C8DD2", 4.0, "빨대"))
+    if FINGER_PADS:
+        FP_FRAMES.append(Th @ Tm(TH_LEN[0] / 2, -T - FPAD_C, 0) @ np.array([[1, 0, 0, 0], [0, -1, 0, 0], [0, 0, -1, 0], [0, 0, 0, 1.]]))
+        ANCH["fpad_th"] = W(FP_FRAMES[-1], (0, 14, 0))
+        y_t1 = -T - FPAD_TUN / 2
+    else:
+        LINES.append((np.array([W(Th, (5, y_s, 0)), W(Th, (TH_LEN[0] - 5, y_s, 0))]), "#3C8DD2", 4.0, "빨대"))
+        y_t1 = y_s
     LINES.append((np.array([W(M2, (TH_LEN[0] + 5, y_s, 0)), W(M2, (sum(TH_LEN) - 8, y_s, 0))]), "#3C8DD2", 4.0, "빨대"))
     yb = T + STRAW_R
     LINES.append((np.array([W(H, (TH_HOLE[0] + 3, yb, TH_HOLE[1] - 2)), W(H, (-6, yb, 4))]), "#3C8DD2", 4.0, "빨대"))
-    LINES.append((np.array([W(M2, (sum(TH_LEN) - 4, y_s, 0)), W(M2, (TH_LEN[0] + 2, y_s, 0)), W(Th, (TH_LEN[0] - 2, y_s, 0)),
-                            W(Th, (3, y_s, 0)), W(H, (TH_HOLE[0], -T - 1, TH_HOLE[1])), W(H, (TH_HOLE[0], yb, TH_HOLE[1])),
+    LINES.append((np.array([W(M2, (sum(TH_LEN) - 4, y_s, 0)), W(M2, (TH_LEN[0] + 2, y_s, 0)), W(Th, (TH_LEN[0] - 2, y_t1, 0)),
+                            W(Th, (3, y_t1, 0)), W(H, (TH_HOLE[0], -T - 1, TH_HOLE[1])), W(H, (TH_HOLE[0], yb, TH_HOLE[1])),
                             W(H, (-6, yb, 4)), W(H, (0, yb, -TAB_L))]), "#D23C3C", 1.1, "텐던(치실)"))
     ANCH["thumb_tip"] = W(M2, (sum(TH_LEN), -T, 0))
     ANCH["palm"] = W(H, (0, -T, 45))
     build_pad(H)
+    if FINGER_PADS:
+        build_finger_pads()
 
 
 # ================================================================== 프랙탈 패드
+S_PAD = np.array([[0, 0, 1, 0], [0, -1, 0, 0], [1, 0, 0, 0], [0, 0, 0, 1.]])   # 패드 u -> 손 Z, v -> 손바닥 바깥(-Y)
+FP_FRAMES: list = []
+
+
+def place_stack(F, levels, codes, tilts):
+    """받침 윗면 프레임 F 위에 시소 단을 재귀 배치. codes[i] = i단 가운데 겹, codes[i]+'s' = 바깥 겹."""
+    kids = child_positions(levels)
+
+    def rec(i, Fr, path):
+        p = levels[i]
+        a = 0.0 if tilts is None else (tilts[i][path] if isinstance(tilts[i], (list, tuple)) else tilts[i])
+        Fi = Fr @ Tm(0, lvl_H(p), 0) @ Rz(a)
+        leaf = i == len(levels) - 1
+        place(codes[i], Fi, "X,Y,Z", -T / 2, T / 2, C_DARK if not leaf else C3)
+        if not leaf:
+            place(codes[i] + "s", Fi, "X,Y,Z", -1.5 * T, -T / 2, C3)
+            place(codes[i] + "s", Fi, "X,Y,Z", T / 2, 1.5 * T, C3)
+            for j, uc in enumerate(kids[i]):
+                rec(i + 1, Fi @ Tm(uc, 0, 0), path * 2 + j)
+    rec(0, F, 0)
+
+
+def cheek_profile(Lc, c, nd=2.5):
+    """받침 바깥 겹: 직사각형 + 위쪽 고무줄 걸이 홈 2개."""
+    return np.array([[-Lc / 2, -c], [Lc / 2, -c], [Lc / 2, 0], [Lc / 2 - 4, 0], [Lc / 2 - 4, -nd], [Lc / 2 - 7, -nd],
+                     [Lc / 2 - 7, 0], [-Lc / 2 + 7, 0], [-Lc / 2 + 7, -nd], [-Lc / 2 + 4, -nd], [-Lc / 2 + 4, 0], [-Lc / 2, 0]])
+
+
+def build_finger_pads():
+    grp = "손가락 첫마디 패드"
+    add_part(Part("F0", "손가락 받침 가운데 겹", cradle_profile(FPAD_L, FPAD_C - FPAD_TUN, FPAD[0]), group=grp, flute="u",
+                  note=f"바깥 겹보다 {FPAD_TUN:.0f} 낮음 -> 아래로 실이 지나감"))
+    add_part(Part("F0s", "손가락 받침 바깥 겹", cheek_profile(FPAD_L, FPAD_C, 2.0), group=grp, flute="u",
+                  note="손가락 표시선 양쪽에 세워 붙임"))
+    for i, F in enumerate(FP_FRAMES):
+        place("F0", F @ Tm(0, 0, 0), "X,Y,Z", -T / 2, T / 2, C2)
+        place("F0s", F, "X,Y,Z", -1.5 * T, -T / 2, C1)
+        place("F0s", F, "X,Y,Z", T / 2, 1.5 * T, C1)
+        tl = FPAD_TILTS[i % len(FPAD_TILTS)] if POSE["pad_tilt"] else None
+        place_stack(F, FPAD, ["P2", "P3"], tl)
+
+
 def build_pad(H, place_it=True, tilts=None):
     grp = "손바닥 프랙탈 패드"
     Lc = PAD[0]["L"] + 4
     hold = cradle_profile(Lc, PAD_C, PAD[0])
     # 받침: 가운데 겹(홈) + 바깥 2겹(고무줄 걸이 홈이 있는 직사각형)
-    cheek = np.array([[-Lc / 2, -PAD_C], [Lc / 2, -PAD_C], [Lc / 2, 0], [Lc / 2 - 4, 0], [Lc / 2 - 4, -2.5], [Lc / 2 - 7, -2.5],
-                      [Lc / 2 - 7, 0], [-Lc / 2 + 7, 0], [-Lc / 2 + 7, -2.5], [-Lc / 2 + 4, -2.5], [-Lc / 2 + 4, 0], [-Lc / 2, 0]])
+    cheek = cheek_profile(Lc, PAD_C)
     add_part(Part("P0", "받침 가운데 겹 (원호 홈)", hold, group=grp, flute="u", note="1장"))
     add_part(Part("P0s", "받침 바깥 겹", cheek, group=grp, flute="u", note="2장. 위 작은 홈 = 고무줄 걸이"))
     kids = child_positions(PAD)
@@ -223,13 +299,13 @@ def build_pad(H, place_it=True, tilts=None):
         ch = [(u_, PAD[i + 1]) for u_ in kids[i]] if i + 1 < len(PAD) else []
         leaf = i == len(PAD) - 1
         add_part(Part(f"P{i + 1}", f"{i + 1}단 시소" + ("" if leaf else " 가운데 겹"), rocker_profile(p, ch), group=grp, flute="u",
-                      note=f"원호 R{p['R']:.1f} · 회전 ±{lvl_theta(p):.0f}°" + (" · 1장씩 4개" if leaf else "")))
+                      note=f"원호 R{p['R']:.1f} · 회전 ±{lvl_theta(p):.0f}°" + ("" if not FINGER_PADS else " · 손가락 패드와 공용")))
         if not leaf:
             add_part(Part(f"P{i + 1}s", f"{i + 1}단 시소 바깥 겹", rect(-p["L"] / 2, -p["D"], p["L"] / 2, 0), group=grp, flute="u",
                           note="직사각형. 가운데 겹 양옆에 붙여 자식 시소를 옆에서 잡아 줌"))
     if not place_it:
         return
-    Mm = H @ Tm(0, -T - PAD_C, PAD_Z) @ np.array([[0, 0, 1, 0], [0, -1, 0, 0], [1, 0, 0, 0], [0, 0, 0, 1.]])
+    Mm = H @ Tm(0, -T - PAD_C, PAD_Z) @ S_PAD
     ANCH["pad_frame"] = Mm
     place("P0", Mm, "X,Y,Z", -T / 2, T / 2, C2)
     place("P0s", Mm, "X,Y,Z", -1.5 * T, -T / 2, C1)
@@ -237,18 +313,7 @@ def build_pad(H, place_it=True, tilts=None):
     if tilts is None and POSE["pad_tilt"]:
         tilts = [4, [-8, 6], [10, -6, 8, -10]]
 
-    def rec(i, F, path):
-        p = PAD[i]
-        a = 0.0 if tilts is None else (tilts[i][path] if isinstance(tilts[i], (list, tuple)) else tilts[i])
-        Fi = F @ Tm(0, lvl_H(p), 0) @ Rz(a)
-        leaf = i == len(PAD) - 1
-        place(f"P{i + 1}", Fi, "X,Y,Z", -T / 2, T / 2, C_DARK if not leaf else C3)
-        if not leaf:
-            place(f"P{i + 1}s", Fi, "X,Y,Z", -1.5 * T, -T / 2, C3)
-            place(f"P{i + 1}s", Fi, "X,Y,Z", T / 2, 1.5 * T, C3)
-            for j, uc in enumerate(kids[i]):
-                rec(i + 1, Fi @ Tm(uc, 0, 0), path * 2 + j)
-    rec(0, Mm, 0)
+    place_stack(Mm, PAD, [f"P{i + 1}" for i in range(len(PAD))], tilts)
     # 비교용 평판 패드 (같은 받침 크기·높이) - 템플릿 전용
     hgt = PAD_C + sum(lvl_H(q) for q in PAD)
     add_part(Part("P9", "비교용 평판 패드", rect(-Lc / 2, -PAD_C, Lc / 2, hgt - PAD_C), group=grp, flute="u", extra_qty=3,
@@ -339,7 +404,7 @@ def build_arm():
 def build_all(pose=None):
     if pose:
         POSE.update(pose)
-    PARTS.clear(); PLACED.clear(); LINES.clear(); ANCH.clear()
+    PARTS.clear(); PLACED.clear(); LINES.clear(); ANCH.clear(); FP_FRAMES.clear()
     H = build_arm()
     build_hand(H)
     return H
@@ -348,7 +413,7 @@ def build_all(pose=None):
 def build_hand_alone(pose=None):
     if pose:
         POSE.update(pose)
-    PARTS.clear(); PLACED.clear(); LINES.clear(); ANCH.clear()
+    PARTS.clear(); PLACED.clear(); LINES.clear(); ANCH.clear(); FP_FRAMES.clear()
     build_hand(np.eye(4))
 
 

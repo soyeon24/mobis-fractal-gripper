@@ -182,6 +182,10 @@ def make_stl_and_renders():
 
 
 if __name__ == "__main__":
+    if "--palm-only" in sys.argv:
+        mb.FINGER_PADS = False
+        OUT = os.path.join(OUT, "v1_손바닥패드만")
+        os.makedirs(os.path.join(OUT, "sheets"), exist_ok=True)
     print(make_pdf())
     print(make_dxf())
     print(make_stl_and_renders())
