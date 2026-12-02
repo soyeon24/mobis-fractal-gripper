@@ -1,0 +1,18 @@
+== F2. 20 unknown objects, hand aligned to object, strategy by height ==
+ lip friction mu = 0.5  total 42 / 120
+    (2, 'fractal') 0/20
+    (2, 'rigid') 1/20
+    (3, 'fractal') 12/20
+    (3, 'rigid') 14/20
+    (4, 'fractal') 8/20
+    (4, 'rigid') 7/20
+    failure reasons: {'not picked up': 61, 'slid 28 mm inside the hand during ': 4, 'dropped during shake/hold': 9, 'slid 29 mm inside the hand during ': 2, 'slipped out during lift': 2}
+ lip friction mu = 0.8  total 32 / 120
+    (2, 'fractal') 1/20
+    (2, 'rigid') 2/20
+    (3, 'fractal') 10/20
+    (3, 'rigid') 8/20
+    (4, 'fractal') 6/20
+    (4, 'rigid') 5/20
+    failure reasons: {'not picked up': 67, 'slipped out during lift': 4, 'dropped during shake/hold': 9, 'slid 38 mm inside the hand during ': 1, 'slid 32 mm inside the hand during ': 2, 'slid 39 mm inside the hand during ': 1, 'slid 40 mm inside the hand during ': 1, 'slid 27 mm inside the hand during ': 1, 'slid 31 mm inside the hand during ': 1, 'slid 28 mm inside the hand during ': 1}
+elapsed 135.7 s

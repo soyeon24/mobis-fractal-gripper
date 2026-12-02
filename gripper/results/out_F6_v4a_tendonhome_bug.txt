@@ -1,0 +1,17 @@
+== F6. socket friction of the half-moons (mu_s) on the turned box, 2 fingers, F=40 ==
+mu_s=0.0 yaw=10: ok=False tilt=5.4 ncon=0 peak=2.93 obj_rot=7.1 not picked up (object stayed on the table)
+mu_s=0.0 yaw=20: ok=False tilt=3.6 ncon=0 peak=3.67 obj_rot=13.1 not picked up (object stayed on the table)
+mu_s=0.0 yaw=30: ok=False tilt=14.9 ncon=0 peak=4.21 obj_rot=30.0 not picked up (object stayed on the table)
+mu_s=0.1 yaw=10: ok=False tilt=5.4 ncon=0 peak=2.93 obj_rot=7.1 not picked up (object stayed on the table)
+mu_s=0.1 yaw=20: ok=False tilt=3.6 ncon=0 peak=3.67 obj_rot=13.1 not picked up (object stayed on the table)
+mu_s=0.1 yaw=30: ok=False tilt=14.9 ncon=0 peak=4.21 obj_rot=30.0 not picked up (object stayed on the table)
+mu_s=0.2 yaw=10: ok=False tilt=5.4 ncon=0 peak=2.93 obj_rot=7.1 not picked up (object stayed on the table)
+mu_s=0.2 yaw=20: ok=False tilt=3.6 ncon=0 peak=3.67 obj_rot=13.1 not picked up (object stayed on the table)
+mu_s=0.2 yaw=30: ok=False tilt=14.9 ncon=0 peak=4.21 obj_rot=30.0 not picked up (object stayed on the table)
+mu_s=0.3 yaw=10: ok=False tilt=5.4 ncon=0 peak=2.93 obj_rot=7.1 not picked up (object stayed on the table)
+mu_s=0.3 yaw=20: ok=False tilt=3.6 ncon=0 peak=3.67 obj_rot=13.1 not picked up (object stayed on the table)
+mu_s=0.3 yaw=30: ok=False tilt=14.9 ncon=0 peak=4.21 obj_rot=30.0 not picked up (object stayed on the table)
+mu_s=0.5 yaw=10: ok=False tilt=5.4 ncon=0 peak=2.93 obj_rot=7.1 not picked up (object stayed on the table)
+mu_s=0.5 yaw=20: ok=False tilt=3.6 ncon=0 peak=3.67 obj_rot=13.1 not picked up (object stayed on the table)
+mu_s=0.5 yaw=30: ok=False tilt=14.9 ncon=0 peak=4.21 obj_rot=30.0 not picked up (object stayed on the table)
+elapsed 6.0 s

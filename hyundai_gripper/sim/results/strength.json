@@ -1,0 +1,169 @@
+{
+ "pin_bending": [
+  {
+   "level": "L1",
+   "F": 40.5,
+   "d": 2.0,
+   "sigma": 128.9,
+   "SF_PLA": 0.39
+  },
+  {
+   "level": "L1",
+   "F": 40.5,
+   "d": 3.0,
+   "sigma": 38.2,
+   "SF_PLA": 1.31
+  },
+  {
+   "level": "L1",
+   "F": 40.5,
+   "d": 4.0,
+   "sigma": 16.1,
+   "SF_PLA": 3.1
+  },
+  {
+   "level": "L2",
+   "F": 23.1,
+   "d": 2.0,
+   "sigma": 73.5,
+   "SF_PLA": 0.68
+  },
+  {
+   "level": "L2",
+   "F": 23.1,
+   "d": 3.0,
+   "sigma": 21.8,
+   "SF_PLA": 2.29
+  },
+  {
+   "level": "L2",
+   "F": 23.1,
+   "d": 4.0,
+   "sigma": 9.2,
+   "SF_PLA": 5.44
+  },
+  {
+   "level": "L3",
+   "F": 22.2,
+   "d": 2.0,
+   "sigma": 70.7,
+   "SF_PLA": 0.71
+  },
+  {
+   "level": "L3",
+   "F": 22.2,
+   "d": 3.0,
+   "sigma": 20.9,
+   "SF_PLA": 2.39
+  },
+  {
+   "level": "L3",
+   "F": 22.2,
+   "d": 4.0,
+   "sigma": 8.8,
+   "SF_PLA": 5.66
+  }
+ ],
+ "arc_bearing": [
+  {
+   "level": "L1",
+   "F": 40.5,
+   "span": 40,
+   "p": 0.051,
+   "SF_PLA": 988.0
+  },
+  {
+   "level": "L2",
+   "F": 23.1,
+   "span": 20,
+   "p": 0.058,
+   "SF_PLA": 866.0
+  },
+  {
+   "level": "L3",
+   "F": 22.2,
+   "span": 10,
+   "p": 0.111,
+   "SF_PLA": 450.0
+  }
+ ],
+ "lip_shear": {
+  "Ft": 4.44,
+  "area_mm2": 24.0,
+  "tau": 0.19
+ },
+ "flexure": [
+  {
+   "material": "PLA",
+   "L": 8.0,
+   "b": 5.0,
+   "h": 0.65,
+   "range_deg": 20,
+   "strain_pct": 1.42,
+   "fatigue_ok": false
+  },
+  {
+   "material": "PLA",
+   "L": 8.0,
+   "b": 5.0,
+   "h": 0.65,
+   "range_deg": 12,
+   "strain_pct": 0.85,
+   "fatigue_ok": true
+  },
+  {
+   "material": "PLA",
+   "L": 12.0,
+   "b": 5.0,
+   "h": 0.74,
+   "range_deg": 20,
+   "strain_pct": 1.08,
+   "fatigue_ok": false
+  },
+  {
+   "material": "PLA",
+   "L": 12.0,
+   "b": 5.0,
+   "h": 0.74,
+   "range_deg": 12,
+   "strain_pct": 0.65,
+   "fatigue_ok": true
+  },
+  {
+   "material": "PETG",
+   "L": 8.0,
+   "b": 5.0,
+   "h": 0.78,
+   "range_deg": 20,
+   "strain_pct": 1.71,
+   "fatigue_ok": false
+  },
+  {
+   "material": "PETG",
+   "L": 8.0,
+   "b": 5.0,
+   "h": 0.78,
+   "range_deg": 12,
+   "strain_pct": 1.02,
+   "fatigue_ok": true
+  },
+  {
+   "material": "PETG",
+   "L": 12.0,
+   "b": 5.0,
+   "h": 0.9,
+   "range_deg": 20,
+   "strain_pct": 1.3,
+   "fatigue_ok": true
+  },
+  {
+   "material": "PETG",
+   "L": 12.0,
+   "b": 5.0,
+   "h": 0.9,
+   "range_deg": 12,
+   "strain_pct": 0.78,
+   "fatigue_ok": true
+  }
+ ]
+}

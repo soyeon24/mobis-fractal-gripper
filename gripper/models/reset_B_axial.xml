@@ -1,0 +1,39 @@
+
+<mujoco model="reset_B">
+  <compiler angle="degree"/>
+  <option timestep="2e-5" gravity="0.0 0.0 -9.81" cone="elliptic" impratio="5" integrator="implicitfast"/>
+  <default><geom condim="3" contype="0" conaffinity="0"/></default>
+  <worldbody>
+    <geom name="wallR" type="box" size="0.004 0.000500 0.001335" pos="0 0.003150 0.007948" rgba="0.42 0.35 0.26 1"/><geom name="wallL" type="box" size="0.004 0.000500 0.001335" pos="0 -0.003150 0.007948" rgba="0.42 0.35 0.26 1"/><site name="ancA" pos="-0.006000 0 0.015113" size="0.0004"/><site name="ancB" pos="0.006000 0 0.015113" size="0.0004"/>
+    <body name="rocker" pos="0 0 0.030000">
+      <joint name="rock" type="hinge" axis="1 0 0" range="-20.0 20.0" limited="true"
+             frictionloss="0.0005" solreffriction="4e-5 1" damping="2e-5" armature="1e-7"/>
+      <geom name="plate" type="box" size="0.004 0.010 0.001" pos="0 0 -0.001" mass="0.003" rgba="0.81 0.33 0.16 0.6"/>
+      <geom name="camR" type="box" size="0.004 0.004968 0.0015" pos="0 0.005052 -0.013185" euler="-30.0 0 0" rgba="0.81 0.33 0.16 0.6"/><geom name="camL" type="box" size="0.004 0.004968 0.0015" pos="0 -0.005052 -0.013185" euler="30.0 0 0" rgba="0.81 0.33 0.16 0.6"/>
+    </body>
+    <body name="carrier" pos="0 0 0.015113">
+      <joint name="by" type="slide" axis="0 1 0" damping="1e-4"/>
+      <joint name="bz" type="slide" axis="0 0 1" damping="1e-4"/>
+      <geom name="wrapg" type="cylinder" fromto="0 -0.003 0 0 0.003 0" size="0.002500" mass="1e-6" rgba="0 0 0 0"/>
+      <site name="side" pos="0 0 -0.004500" size="0.0003"/><site name="bc" pos="0 0 0" size="0.0003"/>
+      <body name="ball">
+        <joint name="broll" type="hinge" axis="1 0 0" damping="1e-9"/>
+        <geom name="ball" type="sphere" size="0.002500" mass="0.0001" rgba="0.07 0.53 0.42 1"/>
+      </body>
+    </body>
+  </worldbody>
+  <contact>
+    <pair geom1="ball" geom2="camR" friction="0.3 0.3" solref="6e-5 1" solimp="0.95 0.99 0.0002"/><pair geom1="ball" geom2="camL" friction="0.3 0.3" solref="6e-5 1" solimp="0.95 0.99 0.0002"/>
+    <pair geom1="ball" geom2="wallR" friction="0.3 0.3" solref="6e-5 1" solimp="0.95 0.99 0.0002"/><pair geom1="ball" geom2="wallL" friction="0.3 0.3" solref="6e-5 1" solimp="0.95 0.99 0.0002"/>
+    <pair geom1="wallR" geom2="camR" friction="0.3 0.3" solref="6e-5 1" solimp="0.95 0.99 0.0002"/><pair geom1="wallR" geom2="camL" friction="0.3 0.3" solref="6e-5 1" solimp="0.95 0.99 0.0002"/><pair geom1="wallL" geom2="camR" friction="0.3 0.3" solref="6e-5 1" solimp="0.95 0.99 0.0002"/><pair geom1="wallL" geom2="camL" friction="0.3 0.3" solref="6e-5 1" solimp="0.95 0.99 0.0002"/>
+  </contact>
+  <tendon>
+    <spatial name="cord" width="0.0003" rgba="0.69 0.45 0.1 1">
+      <site site="ancA"/><geom geom="wrapg" sidesite="side"/><site site="ancB"/>
+    </spatial>
+  </tendon>
+  <actuator>
+    <motor name="tension" tendon="cord" gear="-1" ctrllimited="true" ctrlrange="0 50"/>
+    <motor name="drive" joint="rock" gear="1" ctrllimited="true" ctrlrange="-0.2 0.2"/>
+  </actuator>
+</mujoco>

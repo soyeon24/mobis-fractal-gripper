@@ -1,0 +1,4 @@
+== H6e. unknown objects, aligned, table-follow, higher lip friction ==
+ mu = 0.8 {(2, 'fractal'): '11/20', (2, 'rigid'): '10/20', (3, 'fractal'): '7/20', (3, 'rigid'): '4/20', (4, 'fractal'): '16/20', (4, 'rigid'): '16/20'} total 64 / 120
+ mu = 1.0 {(2, 'fractal'): '11/20', (2, 'rigid'): '13/20', (3, 'fractal'): '4/20', (3, 'rigid'): '15/20', (4, 'fractal'): '16/20', (4, 'rigid'): '15/20'} total 74 / 120
+elapsed 158.5 s

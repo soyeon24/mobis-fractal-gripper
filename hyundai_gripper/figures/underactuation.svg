@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="840" viewBox="0 0 1360 840" font-family="Malgun Gothic, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+<defs><marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#C0392B"/></marker></defs>
+<rect width="1360" height="840" fill="#ffffff"/>
+<text x="30" y="44" font-size="26" font-weight="700" fill="#222">언더액추에이션 손가락의 동작 원리</text>
+<text x="30" y="72" font-size="15" fill="#555">실 1가닥으로 관절 3개를 굽힙니다. 물체에 먼저 닿은 마디가 멈추면 힘이 다음 관절로 넘어가, 모양을 몰라도 감싸 쥡니다.</text>
+<rect x="26" y="96" width="318" height="380" rx="12" fill="#FAFAF7" stroke="#E2DDD3"/>
+<text x="42" y="126" font-size="17" font-weight="700" fill="#222">① 펼친 상태</text>
+<rect x="50.0" y="162.0" width="56" height="52" rx="6" fill="#D9C4A0" stroke="#8A6A43" stroke-width="1.5"/>
+<text x="78.0" y="180.0" font-size="12" text-anchor="middle" fill="#555">손바닥</text>
+<circle cx="120.2" cy="276.4" r="55.5" fill="#D5DBE0" stroke="#95A5A6" stroke-width="1.5"/>
+<text x="120.2" y="281.4" font-size="13" text-anchor="middle" fill="#555">물체</text>
+<polygon points="111.0,199.0 197.0,199.0 197.0,177.0 111.0,177.0" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="203.0,199.0 259.0,199.0 259.0,177.0 203.0,177.0" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="265.0,199.0 309.0,199.0 309.0,177.0 265.0,177.0" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M95.0,174.0 Q108.0,170.0 121.0,174.0" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M187.0,174.0 Q200.0,170.0 213.0,174.0" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M187.0,170.8 Q200.0,166.8 213.0,170.8" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M249.0,174.0 Q262.0,170.0 275.0,174.0" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M249.0,170.8 Q262.0,166.8 275.0,170.8" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M249.0,167.6 Q262.0,163.6 275.0,167.6" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M68.0,194.1 L106.0,194.1 L128.2,194.1 L179.8,194.1 L213.6,194.1 L248.4,194.1 L273.0,194.1 L305.0,194.1" fill="none" stroke="#C0392B" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="128.2" cy="194.1" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="179.8" cy="194.1" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="213.6" cy="194.1" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="248.4" cy="194.1" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="273.0" cy="194.1" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="305.0" cy="194.1" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="305.0" cy="194.1" r="3.4" fill="#C0392B"/>
+<circle cx="108.0" cy="188.0" r="5.2" fill="#fff" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="200.0" cy="188.0" r="5.2" fill="#fff" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="262.0" cy="188.0" r="5.2" fill="#fff" stroke="#8A6A43" stroke-width="1.4"/>
+<text x="42" y="388" font-size="14" fill="#222">실을 당기기 전입니다.</text>
+<text x="42" y="410" font-size="14" fill="#222">손등 고무줄이 손가락을</text>
+<text x="42" y="432" font-size="14" fill="#222">일자로 펴 두고 있습니다.</text>
+<text x="348" y="230.0" font-size="22" text-anchor="middle" fill="#B9B2A5">▶</text>
+<rect x="356" y="96" width="318" height="380" rx="12" fill="#FAFAF7" stroke="#E2DDD3"/>
+<text x="372" y="126" font-size="17" font-weight="700" fill="#222">② 첫마디가 먼저 굽음</text>
+<rect x="380.0" y="162.0" width="56" height="52" rx="6" fill="#D9C4A0" stroke="#8A6A43" stroke-width="1.5"/>
+<text x="408.0" y="180.0" font-size="12" text-anchor="middle" fill="#555">손바닥</text>
+<circle cx="450.2" cy="276.4" r="55.5" fill="#D5DBE0" stroke="#95A5A6" stroke-width="1.5"/>
+<text x="450.2" y="281.4" font-size="13" text-anchor="middle" fill="#555">물체</text>
+<polygon points="434.3,198.8 505.6,246.9 517.9,228.6 446.6,180.6" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="510.6,250.2 557.0,281.6 569.3,263.3 522.9,232.0" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="562.0,284.9 598.5,309.5 610.8,291.3 574.3,266.7" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M425.0,174.0 Q443.3,170.8 456.6,183.7" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M511.3,220.6 Q524.3,224.5 532.9,235.1" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M513.1,217.9 Q526.1,221.9 534.7,232.5" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M562.7,255.2 Q575.7,259.2 584.3,269.8" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M564.5,252.6 Q577.5,256.5 586.1,267.1" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M566.3,249.9 Q579.3,253.9 587.9,264.5" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M398.0,194.1 L436.0,194.1 L451.4,204.3 L494.1,233.1 L522.2,252.1 L551.0,271.5 L571.4,285.3 L597.9,303.2" fill="none" stroke="#C0392B" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="451.4" cy="204.3" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="494.1" cy="233.1" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="522.2" cy="252.1" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="551.0" cy="271.5" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="571.4" cy="285.3" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="597.9" cy="303.2" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="597.9" cy="303.2" r="3.4" fill="#C0392B"/>
+<line x1="398.0" y1="194.1" x2="372.3" y2="194.1" stroke="#C0392B" stroke-width="2.2" marker-end="url(#arrR)"/>
+<circle cx="438.0" cy="188.0" r="5.2" fill="#F39C12" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="514.3" cy="239.4" r="5.2" fill="#fff" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="565.7" cy="274.1" r="5.2" fill="#fff" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="481.2" cy="230.4" r="4.2" fill="#C0392B" stroke="#fff" stroke-width="1.2"/>
+<text x="372" y="388" font-size="14" fill="#222">고무줄이 가장 약한(1줄)</text>
+<text x="372" y="410" font-size="14" fill="#222">첫 관절부터 굽어</text>
+<text x="372" y="432" font-size="14" fill="#222">첫마디가 물체에 닿습니다.</text>
+<text x="678" y="230.0" font-size="22" text-anchor="middle" fill="#B9B2A5">▶</text>
+<rect x="686" y="96" width="318" height="380" rx="12" fill="#FAFAF7" stroke="#E2DDD3"/>
+<text x="702" y="126" font-size="17" font-weight="700" fill="#222">③ 닿으면 멈추고 다음 관절로</text>
+<rect x="710.0" y="162.0" width="56" height="52" rx="6" fill="#D9C4A0" stroke="#8A6A43" stroke-width="1.5"/>
+<text x="738.0" y="180.0" font-size="12" text-anchor="middle" fill="#555">손바닥</text>
+<circle cx="780.2" cy="276.4" r="55.5" fill="#D5DBE0" stroke="#95A5A6" stroke-width="1.5"/>
+<text x="780.2" y="281.4" font-size="13" text-anchor="middle" fill="#555">물체</text>
+<polygon points="764.3,198.8 835.6,246.9 847.9,228.6 776.6,180.6" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="833.5,243.2 837.4,299.1 859.4,297.5 855.5,241.7" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="837.8,305.1 840.9,348.9 862.8,347.4 859.8,303.5" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M755.0,174.0 Q773.3,170.8 786.6,183.7" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M841.3,220.6 Q859.9,230.4 859.1,251.4" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M843.1,217.9 Q862.6,228.8 862.3,251.2" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M861.7,287.3 Q866.6,300.0 863.5,313.3" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M864.8,287.1 Q869.7,299.8 866.7,313.1" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M868.0,286.9 Q872.9,299.6 869.9,312.8" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M728.0,194.1 L766.0,194.1 L781.4,204.3 L824.1,233.1 L839.2,253.5 L841.6,288.1 L843.3,312.7 L845.6,344.6" fill="none" stroke="#C0392B" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="781.4" cy="204.3" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="824.1" cy="233.1" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="839.2" cy="253.5" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="841.6" cy="288.1" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="843.3" cy="312.7" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="845.6" cy="344.6" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="845.6" cy="344.6" r="3.4" fill="#C0392B"/>
+<line x1="728.0" y1="194.1" x2="694.6" y2="194.1" stroke="#C0392B" stroke-width="2.2" marker-end="url(#arrR)"/>
+<circle cx="768.0" cy="188.0" r="5.2" fill="#7F8C8D" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="844.3" cy="239.4" r="5.2" fill="#F39C12" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="848.6" cy="301.3" r="5.2" fill="#fff" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="811.2" cy="230.4" r="4.2" fill="#C0392B" stroke="#fff" stroke-width="1.2"/>
+<circle cx="835.6" cy="272.5" r="4.2" fill="#C0392B" stroke="#fff" stroke-width="1.2"/>
+<text x="702" y="388" font-size="14" fill="#222">첫마디가 물체에 막히면</text>
+<text x="702" y="410" font-size="14" fill="#222">실의 힘이 다음 관절(2줄)로</text>
+<text x="702" y="432" font-size="14" fill="#222">넘어가 중간마디가 굽습니다.</text>
+<text x="1008" y="230.0" font-size="22" text-anchor="middle" fill="#B9B2A5">▶</text>
+<rect x="1016" y="96" width="318" height="380" rx="12" fill="#FAFAF7" stroke="#E2DDD3"/>
+<text x="1032" y="126" font-size="17" font-weight="700" fill="#222">④ 끝마디까지 감싸기</text>
+<rect x="1040.0" y="162.0" width="56" height="52" rx="6" fill="#D9C4A0" stroke="#8A6A43" stroke-width="1.5"/>
+<text x="1068.0" y="180.0" font-size="12" text-anchor="middle" fill="#555">손바닥</text>
+<circle cx="1110.2" cy="276.4" r="55.5" fill="#D5DBE0" stroke="#95A5A6" stroke-width="1.5"/>
+<text x="1110.2" y="281.4" font-size="13" text-anchor="middle" fill="#555">물체</text>
+<polygon points="1094.3,198.8 1165.6,246.9 1177.9,228.6 1106.6,180.6" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="1163.5,243.2 1167.4,299.1 1189.4,297.5 1185.5,241.7" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="1168.6,295.8 1138.0,327.5 1153.9,342.7 1184.4,311.1" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M1085.0,174.0 Q1103.3,170.8 1116.6,183.7" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1171.3,220.6 Q1189.9,230.4 1189.1,251.4" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1173.1,217.9 Q1192.6,228.8 1192.3,251.2" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1191.7,287.3 Q1195.5,307.5 1179.6,320.4" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1194.8,287.1 Q1198.5,308.5 1181.9,322.6" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1198.0,286.9 Q1201.5,309.6 1184.2,324.8" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1058.0,194.1 L1096.0,194.1 L1111.4,204.3 L1154.1,233.1 L1169.2,253.5 L1171.6,288.1 L1166.6,305.0 L1144.4,328.0" fill="none" stroke="#C0392B" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="1111.4" cy="204.3" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="1154.1" cy="233.1" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="1169.2" cy="253.5" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="1171.6" cy="288.1" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="1166.6" cy="305.0" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="1144.4" cy="328.0" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="1144.4" cy="328.0" r="3.4" fill="#C0392B"/>
+<line x1="1058.0" y1="194.1" x2="1018.0" y2="194.1" stroke="#C0392B" stroke-width="2.2" marker-end="url(#arrR)"/>
+<circle cx="1098.0" cy="188.0" r="5.2" fill="#7F8C8D" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="1174.3" cy="239.4" r="5.2" fill="#7F8C8D" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="1178.6" cy="301.3" r="5.2" fill="#F39C12" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="1141.2" cy="230.4" r="4.2" fill="#C0392B" stroke="#fff" stroke-width="1.2"/>
+<circle cx="1165.6" cy="272.5" r="4.2" fill="#C0392B" stroke="#fff" stroke-width="1.2"/>
+<circle cx="1150.1" cy="314.9" r="4.2" fill="#C0392B" stroke="#fff" stroke-width="1.2"/>
+<text x="1032" y="388" font-size="14" fill="#222">마지막 관절(3줄)까지 굽어</text>
+<text x="1032" y="410" font-size="14" fill="#222">세 마디가 모두 물체에 닿고</text>
+<text x="1032" y="432" font-size="14" fill="#222">모양에 맞춰 감싸 쥡니다.</text>
+<rect x="26" y="494" width="648" height="326" rx="12" fill="#FAFAF7" stroke="#E2DDD3"/>
+<text x="44" y="524" font-size="17" font-weight="700" fill="#222">같은 실, 같은 당김 → 물체에 따라 다른 모양</text>
+<rect x="62.0" y="538.0" width="56" height="52" rx="6" fill="#D9C4A0" stroke="#8A6A43" stroke-width="1.5"/>
+<circle cx="133.4" cy="673.6" r="81.6" fill="#D5DBE0" stroke="#95A5A6" stroke-width="1.5"/>
+<polygon points="117.9,575.2 195.2,612.9 204.8,593.1 127.5,555.4" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="194.1,611.8 218.7,662.2 238.4,652.5 213.9,602.2" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="218.5,661.1 210.9,704.4 232.5,708.3 240.2,664.9" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M107.0,550.0 Q124.0,546.5 137.8,557.1" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M197.1,586.0 Q215.4,591.6 221.0,609.9" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M198.5,583.2 Q217.7,589.3 223.8,608.5" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M236.8,642.2 Q247.7,657.6 241.4,675.3" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M239.6,640.8 Q250.9,657.1 244.5,675.8" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M242.5,639.4 Q254.0,656.7 247.7,676.4" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M80.0,570.0 L118.0,570.0 L135.5,578.3 L181.8,600.9 L203.2,619.2 L218.5,650.4 L222.0,669.8 L216.4,701.4" fill="none" stroke="#C0392B" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="135.5" cy="578.3" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="181.8" cy="600.9" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="203.2" cy="619.2" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="218.5" cy="650.4" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="222.0" cy="669.8" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="216.4" cy="701.4" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="216.4" cy="701.4" r="3.4" fill="#C0392B"/>
+<line x1="80.0" y1="570.0" x2="40.0" y2="570.0" stroke="#C0392B" stroke-width="2.2" marker-end="url(#arrR)"/>
+<circle cx="120.0" cy="564.0" r="5.2" fill="#7F8C8D" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="202.7" cy="604.3" r="5.2" fill="#7F8C8D" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="229.9" cy="660.1" r="5.2" fill="#7F8C8D" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="169.2" cy="600.2" r="4.2" fill="#C0392B" stroke="#fff" stroke-width="1.2"/>
+<circle cx="206.8" cy="637.8" r="4.2" fill="#C0392B" stroke="#fff" stroke-width="1.2"/>
+<circle cx="213.8" cy="687.8" r="4.2" fill="#C0392B" stroke="#fff" stroke-width="1.2"/>
+<text x="190" y="794" font-size="14" text-anchor="middle" fill="#222">큰 물체</text>
+<rect x="386.0" y="538.0" width="56" height="52" rx="6" fill="#D9C4A0" stroke="#8A6A43" stroke-width="1.5"/>
+<circle cx="458.3" cy="638.2" r="36.7" fill="#D5DBE0" stroke="#95A5A6" stroke-width="1.5"/>
+<polygon points="439.2,574.4 505.1,629.6 519.2,612.8 453.4,557.5" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="503.1,622.2 484.0,674.8 504.6,682.3 523.8,629.7" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="488.8,670.9 445.2,677.0 448.3,698.8 491.8,692.7" fill="#E9D8BC" stroke="#8A6A43" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M431.0,550.0 Q450.2,547.1 463.0,561.6" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M513.5,604.1 Q531.9,618.5 523.2,640.1" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M515.6,601.6 Q535.0,617.6 526.2,641.2" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M510.9,674.0 Q504.6,695.4 482.3,697.1" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M513.9,675.1 Q506.6,697.9 482.8,700.2" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M516.9,676.2 Q508.6,700.4 483.2,703.4" fill="none" stroke="#2E86AB" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M404.0,570.0 L442.0,570.0 L455.6,581.6 L495.1,614.8 L504.1,633.9 L492.3,666.5 L481.5,676.9 L449.8,681.4" fill="none" stroke="#C0392B" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="455.6" cy="581.6" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="495.1" cy="614.8" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="504.1" cy="633.9" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="492.3" cy="666.5" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="481.5" cy="676.9" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="449.8" cy="681.4" r="2.6" fill="#fff" stroke="#C0392B" stroke-width="1.2"/>
+<circle cx="449.8" cy="681.4" r="3.4" fill="#C0392B"/>
+<line x1="404.0" y1="570.0" x2="364.0" y2="570.0" stroke="#C0392B" stroke-width="2.2" marker-end="url(#arrR)"/>
+<circle cx="444.0" cy="564.0" r="5.2" fill="#7F8C8D" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="514.5" cy="623.1" r="5.2" fill="#7F8C8D" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="493.3" cy="681.4" r="5.2" fill="#7F8C8D" stroke="#8A6A43" stroke-width="1.4"/>
+<circle cx="481.8" cy="610.1" r="4.2" fill="#C0392B" stroke="#fff" stroke-width="1.2"/>
+<circle cx="492.7" cy="650.7" r="4.2" fill="#C0392B" stroke="#fff" stroke-width="1.2"/>
+<circle cx="463.4" cy="674.5" r="4.2" fill="#C0392B" stroke="#fff" stroke-width="1.2"/>
+<text x="514" y="794" font-size="14" text-anchor="middle" fill="#222">작은 물체</text>
+<rect x="700" y="494" width="634" height="326" rx="12" fill="#FAFAF7" stroke="#E2DDD3"/>
+<text x="718" y="524" font-size="17" font-weight="700" fill="#222">구성과 범례</text>
+<g transform="translate(722,556)"><line x1="0" y1="0" x2="30" y2="0" stroke="#C0392B" stroke-width="2.4"/></g>
+<text x="764" y="561" font-size="14" fill="#222">굽힘 실(치실) · 손바닥 쪽 빨대 가이드를 지나 손끝에 고정</text>
+<g transform="translate(722,586)"><path d="M0,4 Q15,-8 30,4" fill="none" stroke="#2E86AB" stroke-width="2"/></g>
+<text x="764" y="591" font-size="14" fill="#222">폄 고무줄(손등 쪽) · 관절마다 1줄 → 2줄 → 3줄</text>
+<g transform="translate(722,616)"><circle cx="15" cy="0" r="5.2" fill="#F39C12" stroke="#8A6A43"/></g>
+<text x="764" y="621" font-size="14" fill="#222">지금 굽고 있는 관절</text>
+<g transform="translate(722,646)"><circle cx="15" cy="0" r="5.2" fill="#7F8C8D" stroke="#8A6A43"/></g>
+<text x="764" y="651" font-size="14" fill="#222">물체에 막혀 멈춘 관절</text>
+<g transform="translate(722,676)"><circle cx="15" cy="0" r="4.2" fill="#C0392B" stroke="#fff"/></g>
+<text x="764" y="681" font-size="14" fill="#222">물체와 닿은 점</text>
+<text x="722" y="722" font-size="13.5" fill="#555">왜 첫마디부터 굽나요? 고무줄이 약한 관절일수록 적은 힘에 굽습니다.</text>
+<text x="722" y="744" font-size="13.5" fill="#555">그래서 1줄(첫 관절) → 2줄 → 3줄(끝 관절) 순서로 굽어 안쪽부터 감쌉니다.</text>
+</svg>

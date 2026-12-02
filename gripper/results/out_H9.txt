@@ -1,0 +1,28 @@
+== H9. sliding friction of the half-moons in their sockets (mu_s) ==
+egg                nf=4 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.495 rise=121.9 shift=34.4 peak=2.72 ncon=7 rock=14.9 ok=False slid 34 mm inside the hand during shake (unstable hold)
+sponge             nf=3 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.827 rise=0.0 shift=1.1 peak=3.86 ncon=0 rock=16.1 ok=False not picked up (object stayed on the table)
+wedge_taper        nf=2 fractal F= 60.0 mu=0.5 rigid_wrist  close=1.088 rise=-0.0 shift=1.0 peak=6.5 ncon=0 rock=14.9 ok=False not picked up (object stayed on the table)
+wedge_taper        nf=4 fractal F= 60.0 mu=0.5 rigid_wrist  close=1.034 rise=0.0 shift=1.0 peak=5.92 ncon=0 rock=14.9 ok=False not picked up (object stayed on the table)
+cable_harness_d8   nf=2 fractal F= 60.0 mu=0.5 table_follow close=1.095 rise=0.0 shift=143.0 peak=2.34 ncon=0 rock=15.0 ok=False dropped during shake/hold
+mu_s=0.0: success 13/18, mean max half-moon tilt 15.0 deg, mean contacts at hold 6.7
+egg                nf=4 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.495 rise=121.7 shift=34.1 peak=2.72 ncon=7 rock=14.9 ok=False slid 34 mm inside the hand during shake (unstable hold)
+wedge_taper        nf=2 fractal F= 60.0 mu=0.5 rigid_wrist  close=1.088 rise=-0.0 shift=1.0 peak=6.5 ncon=0 rock=14.9 ok=False not picked up (object stayed on the table)
+wedge_taper        nf=4 fractal F= 60.0 mu=0.5 rigid_wrist  close=1.034 rise=0.0 shift=1.0 peak=5.92 ncon=0 rock=14.9 ok=False not picked up (object stayed on the table)
+cable_harness_d8   nf=2 fractal F= 60.0 mu=0.5 table_follow close=1.095 rise=0.0 shift=143.0 peak=2.34 ncon=0 rock=15.0 ok=False dropped during shake/hold
+mu_s=0.1: success 14/18, mean max half-moon tilt 14.9 deg, mean contacts at hold 7.2
+egg                nf=4 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.495 rise=121.5 shift=33.8 peak=2.72 ncon=6 rock=14.9 ok=False slid 34 mm inside the hand during shake (unstable hold)
+wedge_taper        nf=2 fractal F= 60.0 mu=0.5 rigid_wrist  close=1.088 rise=-0.0 shift=1.0 peak=6.5 ncon=0 rock=14.9 ok=False not picked up (object stayed on the table)
+wedge_taper        nf=4 fractal F= 60.0 mu=0.5 rigid_wrist  close=1.034 rise=0.0 shift=1.0 peak=5.92 ncon=0 rock=14.9 ok=False not picked up (object stayed on the table)
+cable_harness_d8   nf=2 fractal F= 60.0 mu=0.5 table_follow close=1.095 rise=0.0 shift=143.0 peak=2.34 ncon=0 rock=15.0 ok=False dropped during shake/hold
+mu_s=0.2: success 14/18, mean max half-moon tilt 14.9 deg, mean contacts at hold 7.2
+egg                nf=4 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.495 rise=121.2 shift=33.3 peak=2.72 ncon=4 rock=14.9 ok=False slid 33 mm inside the hand during shake (unstable hold)
+wedge_taper        nf=2 fractal F= 60.0 mu=0.5 rigid_wrist  close=1.088 rise=-0.0 shift=1.0 peak=6.5 ncon=0 rock=14.9 ok=False not picked up (object stayed on the table)
+wedge_taper        nf=4 fractal F= 60.0 mu=0.5 rigid_wrist  close=1.034 rise=0.0 shift=1.0 peak=5.92 ncon=0 rock=14.9 ok=False not picked up (object stayed on the table)
+cable_harness_d8   nf=2 fractal F= 60.0 mu=0.5 table_follow close=1.095 rise=0.0 shift=143.0 peak=2.34 ncon=0 rock=15.0 ok=False dropped during shake/hold
+mu_s=0.3: success 14/18, mean max half-moon tilt 14.9 deg, mean contacts at hold 7.0
+egg                nf=4 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.495 rise=120.9 shift=32.9 peak=2.72 ncon=4 rock=14.9 ok=False slid 33 mm inside the hand during shake (unstable hold)
+wedge_taper        nf=2 fractal F= 60.0 mu=0.5 rigid_wrist  close=1.088 rise=-0.0 shift=1.0 peak=6.5 ncon=0 rock=14.9 ok=False not picked up (object stayed on the table)
+wedge_taper        nf=4 fractal F= 60.0 mu=0.5 rigid_wrist  close=1.034 rise=0.0 shift=1.0 peak=5.92 ncon=0 rock=14.9 ok=False not picked up (object stayed on the table)
+cable_harness_d8   nf=2 fractal F= 60.0 mu=0.5 table_follow close=1.095 rise=0.0 shift=143.0 peak=2.34 ncon=0 rock=15.0 ok=False dropped during shake/hold
+mu_s=0.5: success 14/18, mean max half-moon tilt 14.9 deg, mean contacts at hold 6.9
+elapsed 110.3 s

@@ -1,0 +1,61 @@
+{
+ "tilt": [
+  {
+   "deg": 0,
+   "flat": 5,
+   "fractal": 5
+  },
+  {
+   "deg": 5,
+   "flat": 5,
+   "fractal": 5
+  },
+  {
+   "deg": 10,
+   "flat": 0,
+   "fractal": 1
+  },
+  {
+   "deg": 15,
+   "flat": 0,
+   "fractal": 3
+  },
+  {
+   "deg": 20,
+   "flat": 0,
+   "fractal": 3
+  },
+  {
+   "deg": 30,
+   "flat": 0,
+   "fractal": 5
+  },
+  {
+   "deg": 40,
+   "flat": 4,
+   "fractal": 5
+  }
+ ],
+ "radius": [
+  {
+   "R_mm": 15.0,
+   "flat": 15.599609375,
+   "fractal": null
+  },
+  {
+   "R_mm": 25.0,
+   "flat": 15.599609375,
+   "fractal": 12.095703125
+  },
+  {
+   "R_mm": 40.0,
+   "flat": 15.599609375,
+   "fractal": 15.015625
+  },
+  {
+   "R_mm": 60.0,
+   "flat": 15.599609375,
+   "fractal": 14.86962890625
+  }
+ ]
+}

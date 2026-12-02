@@ -1,0 +1,26 @@
+== F3. maximum payload (bisection, F=100 N) ==
+cyl_d60 mu=0.5 nf=2 fractal max payload ~ 0.59 kg
+cyl_d60 mu=0.5 nf=2 rigid   max payload ~ 0.59 kg
+cyl_d60 mu=0.5 nf=3 fractal max payload ~ 0.53 kg
+cyl_d60 mu=0.5 nf=3 rigid   max payload ~ 0.53 kg
+cyl_d60 mu=0.5 nf=4 fractal max payload ~ 0.47 kg
+cyl_d60 mu=0.5 nf=4 rigid   max payload ~ 0.47 kg
+cyl_d60 mu=0.8 nf=2 fractal max payload ~ 0.77 kg
+cyl_d60 mu=0.8 nf=2 rigid   max payload ~ 0.71 kg
+cyl_d60 mu=0.8 nf=3 fractal max payload ~ 0.83 kg
+cyl_d60 mu=0.8 nf=3 rigid   max payload ~ 0.83 kg
+cyl_d60 mu=0.8 nf=4 fractal max payload ~ 0.65 kg
+cyl_d60 mu=0.8 nf=4 rigid   max payload ~ 0.65 kg
+tub_d75 mu=0.5 nf=2 fractal max payload ~ 0.59 kg
+tub_d75 mu=0.5 nf=2 rigid   max payload ~ 0.53 kg
+tub_d75 mu=0.5 nf=3 fractal max payload ~ 0.59 kg
+tub_d75 mu=0.5 nf=3 rigid   max payload ~ 0.59 kg
+tub_d75 mu=0.5 nf=4 fractal max payload ~ 0.40 kg
+tub_d75 mu=0.5 nf=4 rigid   max payload ~ 0.40 kg
+tub_d75 mu=0.8 nf=2 fractal max payload ~ 0.71 kg
+tub_d75 mu=0.8 nf=2 rigid   max payload ~ 0.71 kg
+tub_d75 mu=0.8 nf=3 fractal max payload ~ 0.83 kg
+tub_d75 mu=0.8 nf=3 rigid   max payload ~ 0.83 kg
+tub_d75 mu=0.8 nf=4 fractal max payload ~ 0.65 kg
+tub_d75 mu=0.8 nf=4 rigid   max payload ~ 0.65 kg
+elapsed 119.9 s

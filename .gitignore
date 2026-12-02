@@ -1,0 +1,8 @@
+# 이 폴더에서는 그리퍼 프로젝트 두 폴더만 올림 (다른 학교 폴더, zip 제외)
+/*
+!/.gitignore
+!/README.md
+!/gripper/
+!/hyundai_gripper/
+__pycache__/
+*.pyc

@@ -1,0 +1,17 @@
+== F6. socket friction of the half-moons (mu_s) on the turned box, 2 fingers, F=60 ==
+mu_s=0.0 yaw=10: ok=True tilt=6.1 ncon=8 peak=4.22 obj_rot=10.6 
+mu_s=0.0 yaw=20: ok=True tilt=5.3 ncon=8 peak=4.55 obj_rot=20.7 
+mu_s=0.0 yaw=30: ok=True tilt=11.8 ncon=10 peak=8.37 obj_rot=31.9 
+mu_s=0.1 yaw=10: ok=True tilt=6.2 ncon=8 peak=3.56 obj_rot=10.7 
+mu_s=0.1 yaw=20: ok=True tilt=5.4 ncon=8 peak=4.37 obj_rot=20.5 
+mu_s=0.1 yaw=30: ok=False tilt=11.7 ncon=10 peak=8.24 obj_rot=32.1 slid 26 mm inside the hand during shake (unstable hold)
+mu_s=0.2 yaw=10: ok=True tilt=6.2 ncon=8 peak=4.04 obj_rot=10.6 
+mu_s=0.2 yaw=20: ok=True tilt=5.6 ncon=8 peak=4.66 obj_rot=20.8 
+mu_s=0.2 yaw=30: ok=True tilt=11.7 ncon=10 peak=8.87 obj_rot=31.7 
+mu_s=0.3 yaw=10: ok=True tilt=6.1 ncon=8 peak=3.69 obj_rot=10.7 
+mu_s=0.3 yaw=20: ok=True tilt=5.4 ncon=8 peak=5.13 obj_rot=20.5 
+mu_s=0.3 yaw=30: ok=False tilt=11.6 ncon=10 peak=9.54 obj_rot=32.4 dropped during shake/hold
+mu_s=0.5 yaw=10: ok=True tilt=5.8 ncon=8 peak=3.54 obj_rot=10.6 
+mu_s=0.5 yaw=20: ok=True tilt=5.1 ncon=8 peak=4.81 obj_rot=20.6 
+mu_s=0.5 yaw=30: ok=False tilt=11.1 ncon=10 peak=9.22 obj_rot=32.4 dropped during shake/hold
+elapsed 7.4 s

@@ -1,0 +1,38 @@
+== H7. minimum tendon force that still passes lift+shake (bisection 2..100 N), and peak contact force there ==
+egg              nf=2 fractal F_min ~  14.2 N  peak contact at F_min = 12.57 N
+egg              nf=2 rigid   F_min ~  12.7 N  peak contact at F_min = 3.56 N
+egg              nf=3 fractal F_min ~  18.8 N  peak contact at F_min = 4.63 N
+egg              nf=3 rigid   F_min ~  18.8 N  peak contact at F_min = 4.37 N
+egg              nf=4 fractal F_min ~  12.7 N  peak contact at F_min = 2.62 N
+egg              nf=4 rigid   F_min ~  12.7 N  peak contact at F_min = 2.62 N
+glass_bulb_d60   nf=2 fractal F_min ~   5.1 N  peak contact at F_min = 1.66 N
+glass_bulb_d60   nf=2 rigid   F_min ~   5.1 N  peak contact at F_min = 3.14 N
+glass_bulb_d60   nf=3 fractal F_min ~   6.6 N  peak contact at F_min = 2.7 N
+glass_bulb_d60   nf=3 rigid   F_min ~   8.1 N  peak contact at F_min = 2.97 N
+glass_bulb_d60   nf=4 fractal F_min ~  15.8 N  peak contact at F_min = 1.91 N
+glass_bulb_d60   nf=4 rigid   F_min ~  15.8 N  peak contact at F_min = 4.05 N
+sphere_d50       nf=2 fractal F_min ~  20.4 N  peak contact at F_min = 35.16 N
+sphere_d50       nf=2 rigid   F_min ~  20.4 N  peak contact at F_min = 29.92 N
+sphere_d50       nf=3 fractal F_min ~  25.0 N  peak contact at F_min = 29.58 N
+sphere_d50       nf=3 rigid   F_min ~  25.0 N  peak contact at F_min = 28.38 N
+sphere_d50       nf=4 fractal F_min ~  29.6 N  peak contact at F_min = 10.62 N
+sphere_d50       nf=4 rigid   F_min ~  29.6 N  peak contact at F_min = 10.96 N
+cylinder_d60     nf=2 fractal F_min ~  32.6 N  peak contact at F_min = 2.57 N
+cylinder_d60     nf=2 rigid   F_min ~  31.1 N  peak contact at F_min = 5.28 N
+cylinder_d60     nf=3 fractal F_min ~  34.2 N  peak contact at F_min = 1.68 N
+cylinder_d60     nf=3 rigid   F_min ~  34.2 N  peak contact at F_min = 2.62 N
+cylinder_d60     nf=4 fractal F_min ~  41.8 N  peak contact at F_min = 13.08 N
+cylinder_d60     nf=4 rigid   F_min ~  41.8 N  peak contact at F_min = 12.26 N
+box_50           nf=2 fractal F_min ~  26.5 N  peak contact at F_min = 6.71 N
+box_50           nf=2 rigid   F_min ~  28.0 N  peak contact at F_min = 6.99 N
+box_50           nf=3 fractal F_min ~  43.3 N  peak contact at F_min = 6.62 N
+box_50           nf=3 rigid   F_min ~  43.3 N  peak contact at F_min = 6.34 N
+box_50           nf=4 fractal F_min ~  38.8 N  peak contact at F_min = 9.41 N
+box_50           nf=4 rigid   F_min ~  38.8 N  peak contact at F_min = 7.16 N
+sponge           nf=2 fractal F_min ~   5.1 N  peak contact at F_min = 0.24 N
+sponge           nf=2 rigid   F_min ~   5.1 N  peak contact at F_min = 0.24 N
+sponge           nf=3 fractal fails even at 100 N: not picked up (object stayed on the table)
+sponge           nf=3 rigid   fails even at 100 N: not picked up (object stayed on the table)
+sponge           nf=4 fractal F_min ~   8.1 N  peak contact at F_min = 0.27 N
+sponge           nf=4 rigid   F_min ~   8.1 N  peak contact at F_min = 0.27 N
+elapsed 120.7 s

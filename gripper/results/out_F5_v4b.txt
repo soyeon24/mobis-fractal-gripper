@@ -1,0 +1,74 @@
+== F5. left-right adaptation: box turned about the vertical axis / cylinder off the hand centre line (2 fingers) ==
+box50_yaw0         nf=2 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.353 rise=-0.0 shift=1.0 peak=1.17 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 0.0 deg
+box50_yaw0         nf=2 rigid   F= 20.0 mu=0.5 rigid_wrist  close=0.353 rise=0.0 shift=1.0 peak=1.17 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 0.0 deg
+box50_yaw10        nf=2 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.338 rise=0.0 shift=1.0 peak=4.04 ncon=0 rock=6.2 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 10.0 deg
+box50_yaw10        nf=2 rigid   F= 20.0 mu=0.5 rigid_wrist  close=0.306 rise=0.0 shift=1.1 peak=4.78 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 10.0 deg
+box50_yaw20        nf=2 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.289 rise=-0.0 shift=1.1 peak=4.66 ncon=0 rock=5.6 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 20.0 deg
+box50_yaw20        nf=2 rigid   F= 20.0 mu=0.5 rigid_wrist  close=0.292 rise=0.0 shift=1.1 peak=4.24 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 20.0 deg
+box50_yaw30        nf=2 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.273 rise=0.0 shift=0.9 peak=3.77 ncon=0 rock=5.3 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 10.1 deg
+box50_yaw30        nf=2 rigid   F= 20.0 mu=0.5 rigid_wrist  close=0.278 rise=0.0 shift=0.9 peak=4.96 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 10.9 deg
+box50_yaw40        nf=2 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.275 rise=0.0 shift=0.9 peak=4.73 ncon=0 rock=11.3 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 0.5 deg
+box50_yaw40        nf=2 rigid   F= 20.0 mu=0.5 rigid_wrist  close=0.281 rise=0.0 shift=0.9 peak=4.33 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 1.3 deg
+box50_yaw0         nf=2 fractal F= 40.0 mu=0.5 rigid_wrist  close=0.375 rise=-0.0 shift=1.0 peak=1.5 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 0.0 deg
+box50_yaw0         nf=2 rigid   F= 40.0 mu=0.5 rigid_wrist  close=0.375 rise=-0.0 shift=1.0 peak=1.5 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 0.0 deg
+box50_yaw10        nf=2 fractal F= 40.0 mu=0.5 rigid_wrist  close=0.35 rise=0.0 shift=1.0 peak=4.04 ncon=0 rock=6.2 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 10.0 deg
+box50_yaw10        nf=2 rigid   F= 40.0 mu=0.5 rigid_wrist  close=0.359 rise=0.0 shift=1.0 peak=4.78 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 10.0 deg
+box50_yaw20        nf=2 fractal F= 40.0 mu=0.5 rigid_wrist  close=0.373 rise=0.0 shift=1.0 peak=4.66 ncon=0 rock=5.6 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 20.0 deg
+box50_yaw20        nf=2 rigid   F= 40.0 mu=0.5 rigid_wrist  close=0.369 rise=-0.0 shift=1.0 peak=4.24 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 20.0 deg
+box50_yaw30        nf=2 fractal F= 40.0 mu=0.5 rigid_wrist  close=0.308 rise=0.0 shift=1.0 peak=4.32 ncon=0 rock=5.4 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 30.0 deg
+box50_yaw30        nf=2 rigid   F= 40.0 mu=0.5 rigid_wrist  close=0.331 rise=0.0 shift=1.0 peak=4.32 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 30.0 deg
+box50_yaw40        nf=2 fractal F= 40.0 mu=0.5 rigid_wrist  close=0.331 rise=0.0 shift=1.0 peak=5.93 ncon=0 rock=11.4 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 39.0 deg
+box50_yaw40        nf=2 rigid   F= 40.0 mu=0.5 rigid_wrist  close=0.333 rise=0.0 shift=1.0 peak=5.55 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+      object turned by the grasp: 38.9 deg
+box50_yaw0         nf=2 fractal F= 60.0 mu=0.5 rigid_wrist  close=0.512 rise=88.8 shift=2.5 peak=2.63 ncon=8 rock=0.0 ok=True 
+      object turned by the grasp: 3.2 deg
+box50_yaw0         nf=2 rigid   F= 60.0 mu=0.5 rigid_wrist  close=0.512 rise=88.8 shift=2.5 peak=3.03 ncon=8 rock=0.0 ok=True 
+      object turned by the grasp: 3.1 deg
+box50_yaw10        nf=2 fractal F= 60.0 mu=0.5 rigid_wrist  close=0.52 rise=87.7 shift=4.4 peak=4.04 ncon=8 rock=6.2 ok=True 
+      object turned by the grasp: 10.6 deg
+box50_yaw10        nf=2 rigid   F= 60.0 mu=0.5 rigid_wrist  close=0.522 rise=86.8 shift=4.7 peak=4.78 ncon=8 rock=0.0 ok=True 
+      object turned by the grasp: 10.7 deg
+box50_yaw20        nf=2 fractal F= 60.0 mu=0.5 rigid_wrist  close=0.526 rise=84.6 shift=4.8 peak=4.66 ncon=8 rock=5.6 ok=True 
+      object turned by the grasp: 20.8 deg
+box50_yaw20        nf=2 rigid   F= 60.0 mu=0.5 rigid_wrist  close=0.528 rise=84.5 shift=5.4 peak=4.71 ncon=8 rock=0.0 ok=True 
+      object turned by the grasp: 20.7 deg
+box50_yaw30        nf=2 fractal F= 60.0 mu=0.5 rigid_wrist  close=0.408 rise=66.0 shift=23.5 peak=8.87 ncon=10 rock=11.7 ok=True 
+      object turned by the grasp: 31.7 deg
+box50_yaw30        nf=2 rigid   F= 60.0 mu=0.5 rigid_wrist  close=0.374 rise=66.4 shift=21.5 peak=9.44 ncon=6 rock=0.0 ok=True 
+      object turned by the grasp: 31.6 deg
+box50_yaw40        nf=2 fractal F= 60.0 mu=0.5 rigid_wrist  close=0.347 rise=77.4 shift=2.4 peak=7.91 ncon=2 rock=11.4 ok=True 
+      object turned by the grasp: 2.0 deg
+box50_yaw40        nf=2 rigid   F= 60.0 mu=0.5 rigid_wrist  close=0.353 rise=74.0 shift=4.8 peak=8.61 ncon=3 rock=0.0 ok=True 
+      object turned by the grasp: 3.9 deg
+cyl60_off0         nf=2 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.304 rise=0.0 shift=0.9 peak=1.36 ncon=0 rock=13.6 ok=False not picked up (object stayed on the table)
+cyl60_off0         nf=2 rigid   F= 20.0 mu=0.5 rigid_wrist  close=0.292 rise=0.0 shift=0.9 peak=2.82 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+cyl60_off6         nf=2 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.273 rise=0.0 shift=0.9 peak=1.53 ncon=0 rock=10.7 ok=False not picked up (object stayed on the table)
+cyl60_off6         nf=2 rigid   F= 20.0 mu=0.5 rigid_wrist  close=0.292 rise=0.0 shift=0.9 peak=4.64 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+cyl60_off12        nf=2 fractal F= 20.0 mu=0.5 rigid_wrist  close=0.305 rise=0.0 shift=0.9 peak=1.46 ncon=0 rock=11.1 ok=False not picked up (object stayed on the table)
+cyl60_off12        nf=2 rigid   F= 20.0 mu=0.5 rigid_wrist  close=0.295 rise=0.0 shift=0.9 peak=4.59 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+cyl60_off0         nf=2 fractal F= 40.0 mu=0.5 rigid_wrist  close=0.372 rise=0.0 shift=1.1 peak=1.44 ncon=0 rock=13.6 ok=False not picked up (object stayed on the table)
+cyl60_off0         nf=2 rigid   F= 40.0 mu=0.5 rigid_wrist  close=0.35 rise=0.0 shift=1.1 peak=2.82 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+cyl60_off6         nf=2 fractal F= 40.0 mu=0.5 rigid_wrist  close=0.363 rise=0.0 shift=1.1 peak=1.53 ncon=0 rock=10.3 ok=False not picked up (object stayed on the table)
+cyl60_off6         nf=2 rigid   F= 40.0 mu=0.5 rigid_wrist  close=0.351 rise=0.0 shift=1.1 peak=4.64 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+cyl60_off12        nf=2 fractal F= 40.0 mu=0.5 rigid_wrist  close=0.361 rise=0.0 shift=1.1 peak=1.46 ncon=0 rock=11.3 ok=False not picked up (object stayed on the table)
+cyl60_off12        nf=2 rigid   F= 40.0 mu=0.5 rigid_wrist  close=0.352 rise=0.0 shift=1.1 peak=4.59 ncon=0 rock=0.0 ok=False not picked up (object stayed on the table)
+elapsed 13.4 s
